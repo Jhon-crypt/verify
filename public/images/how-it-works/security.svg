@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Shield -->
+  <path d="M60 20L90 30V45C90 65 75 85 60 95C45 85 30 65 30 45V30L60 20Z" fill="#F3F4F6" stroke="#6366F1" stroke-width="2"/>
+  
+  <!-- Lock -->
+  <rect x="45" y="45" width="30" height="25" rx="4" fill="#6366F1"/>
+  <rect x="50" y="35" width="20" height="15" rx="2" fill="#6366F1"/>
+  <circle cx="60" cy="57" r="5" fill="white"/>
+  <rect x="58" y="57" width="4" height="8" fill="white"/>
+  
+  <!-- Stars -->
+  <path d="M35 25L37 30L42 30L38 33L40 38L35 35L30 38L32 33L28 30L33 30L35 25Z" fill="#6366F1"/>
+  <path d="M85 25L87 30L92 30L88 33L90 38L85 35L80 38L82 33L78 30L83 30L85 25Z" fill="#6366F1"/>
+</svg> 

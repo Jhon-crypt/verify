@@ -1,0 +1,5 @@
+---
+description: always commit and push
+globs: 
+alwaysApply: false
+---
